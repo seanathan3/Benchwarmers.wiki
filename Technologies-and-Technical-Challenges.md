@@ -11,3 +11,6 @@ Benchwarmers is implemented with a MERN stack.
 
 # Express
 * Used to define routes and uses middleware to process requests and formulate responses.
+
+# Google Maps API
+* Displays an interactive map and can be customized to hold project data.
