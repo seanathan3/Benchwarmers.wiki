@@ -17,7 +17,7 @@ Benchwarmers's functionality will be focused on user experience for joining game
 * Users can delete their own upcoming games
 
 ## Google Maps
-* When creating an game, the game's location will be pinned onto a Google Map's API
+* When creating a game, the game's location will be pinned onto a Google Map's API
 * A pin for a game will be clickable to display basic game information, and clicking again will lead to the game's show page
 
 ## Search
