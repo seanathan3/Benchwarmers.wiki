@@ -6,6 +6,7 @@ Benchwarmers functionality will be focused on a user's experience for joining ga
 
 ## User Profile
 * Users will be able to add and edit details to their profile page
+* Users can view their upcoming and past games
 * ///Users will be able to add and edit profile photos///
 
 ## CRUD - Events
