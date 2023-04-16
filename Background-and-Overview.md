@@ -1,1 +1,5 @@
-Background and Overview
+Benchwarmers is a website designed to connect users with each other through user created sports events. Once created, this event will be available to other users who can select and opt to join the event. Benchwarmers aims to be a simplistic and modern website that allows users 
+
+Upon logging in, users will have access to creating, viewing, editing, and deleting events. Users will be able to create a sport event, filling in details for date, location, sport, and added details. Upon creation, other logged in users will be able to view and interact with the event by 'signing up' for the event. A Google Maps API will be used to display the location of events, which users can select to view details and join the event.
+
+Benchwarmers will be built using a MERN stack, a combination of four technologies: MongoDB, Express, React, and Node.
