@@ -1,5 +1,4 @@
-##Team Members
-
+## Team Members
 * Sean Abbas - Team Lead
 * Sabrina Desmond - Frontend Lead
 * Ariel Baez - Backend Lead
@@ -9,10 +8,10 @@
 ## Work Breakdown
 
 ### Sunday, April 16
-* Sean Abbas - 
-* Sabrina Desmond - 
-* Ariel Baez - 
-* Charles Cruse - 
+* Sean Abbas - Website Layout Design
+* Sabrina Desmond - Website Layout Design
+* Ariel Baez - User Authentication, Database Creation
+* Charles Cruse - Base Layout Creation
 
 ### Monday, April 17
 * Sean Abbas - 
