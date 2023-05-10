@@ -1,4 +1,5 @@
 ## Game
+```js
 {
     _id: "ty5kdn32pxl"
     "coordinates": {
@@ -22,8 +23,10 @@
     },
     "title": "Advanced Badminton Doubles Game"
 }
+```
 
 ## User
+```js
 {
     "username": "clarence",
     "email": "clarence@gmail.com",
@@ -33,3 +36,4 @@
     "name": "Clarence Smith",
     "hashedPassword": "fj834huf892jhjfdsa883321hjl"
 }
+```
