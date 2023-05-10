@@ -1,3 +1,5 @@
 Welcome to the Benchwarmers wiki!
 
-+ [Background & Overview](background-and-overview)
++ [Background and Overview](background-and-overview)
++ [Functionality and MVP] (functionality-and-MVP)
+
