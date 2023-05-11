@@ -47,17 +47,26 @@
                 },
                 title: "Bball at Washington Sq"
             }
-```
-
-## User
-```js
-{
-    "username": "clarence",
-    "email": "clarence@gmail.com",
-    "bio": "Darts aren't the only thing I'll be throwing tonight.",
-    "borough": "Brooklyn",
-    "favoriteSport": "Darts",
-    "name": "Clarence Smith",
-    "hashedPassword": "fj834huf892jhjfdsa883321hjl"
+        },
+        users: {
+                username: "clarence",
+                email: "clarence@gmail.com",
+                bio: "Darts aren't the only thing I'll be throwing tonight.",
+                borough: "Brooklyn",
+                favoriteSport: "Darts",
+                name: "Clarence Smith",
+                hashedPassword: "fj834huf892jhjfdsa883321hjl"
+               },
+               {
+                username: "pedrokim",
+                email: "pedrokim@gmail.com",
+                bio: "I am a soccer fanatic with luscious locks.",
+                borough: "Queens",
+                favoriteSport: "Soccer",
+                name: "Peter Kim",
+                hashedPassword: bcrypt.hashSync('password', 10)
+               }
+           }
+       }
 }
 ```
