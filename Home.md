@@ -7,4 +7,3 @@ Welcome to the Benchwarmers wiki!
 + [Backend Routes](Backend-Routes)
 + [Frontend Routes](Frontend-Routes)
 + [Sample State](Sample-State)
-+ [DB Schema](DB-Schema)
