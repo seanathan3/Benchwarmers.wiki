@@ -12,7 +12,6 @@
   - < IndexNav />
     - < IndexSportFilter />
     - < IndexSkillLevelFilter />
-
   - < IndexList />
     - < IndexItem />
     - < Map />
